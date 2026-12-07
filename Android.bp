@@ -36,6 +36,11 @@ android_app_certificate {
 }
 
 android_app_certificate {
+    name: "com.android.bt.certificate.override",
+    certificate: "com.android.bt.certificate.override",
+}
+
+android_app_certificate {
     name: "com.android.btservices.certificate.override",
     certificate: "com.android.btservices.certificate.override",
 }
@@ -63,6 +68,11 @@ android_app_certificate {
 android_app_certificate {
     name: "com.android.conscrypt.certificate.override",
     certificate: "com.android.conscrypt.certificate.override",
+}
+
+android_app_certificate {
+    name: "com.android.crashrecovery.certificate.override",
+    certificate: "com.android.crashrecovery.certificate.override",
 }
 
 android_app_certificate {
@@ -186,6 +196,11 @@ android_app_certificate {
 }
 
 android_app_certificate {
+    name: "com.android.npumanager.certificate.override",
+    certificate: "com.android.npumanager.certificate.override",
+}
+
+android_app_certificate {
     name: "com.android.ondevicepersonalization.certificate.override",
     certificate: "com.android.ondevicepersonalization.certificate.override",
 }
@@ -241,8 +256,23 @@ android_app_certificate {
 }
 
 android_app_certificate {
+    name: "com.android.telecom.resources.certificate.override",
+    certificate: "com.android.telecom.resources.certificate.override",
+}
+
+android_app_certificate {
+    name: "com.android.telecomui.certificate.override",
+    certificate: "com.android.telecomui.certificate.override",
+}
+
+android_app_certificate {
     name: "com.android.telephony.certificate.override",
     certificate: "com.android.telephony.certificate.override",
+}
+
+android_app_certificate {
+    name: "com.android.telephonycore.certificate.override",
+    certificate: "com.android.telephonycore.certificate.override",
 }
 
 android_app_certificate {
@@ -258,6 +288,11 @@ android_app_certificate {
 android_app_certificate {
     name: "com.android.tzdata.certificate.override",
     certificate: "com.android.tzdata.certificate.override",
+}
+
+android_app_certificate {
+    name: "com.android.uprobestats.certificate.override",
+    certificate: "com.android.uprobestats.certificate.override",
 }
 
 android_app_certificate {
@@ -278,6 +313,16 @@ android_app_certificate {
 android_app_certificate {
     name: "com.android.vndk.current.certificate.override",
     certificate: "com.android.vndk.current.certificate.override",
+}
+
+android_app_certificate {
+    name: "com.android.webapp.certificate.override",
+    certificate: "com.android.webapp.certificate.override",
+}
+
+android_app_certificate {
+    name: "com.android.webview.bootstrap.certificate.override",
+    certificate: "com.android.webview.bootstrap.certificate.override",
 }
 
 android_app_certificate {

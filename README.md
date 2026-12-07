@@ -3,10 +3,7 @@
 # Usage
 
 ```bash
-croot && git clone https://github.com/PixelOS-Ext/android_vendor_private_keys vendor/private/keys
+croot && git clone https://github.com/RapStuff/shinkai_vendor_private_keys vendor/lineage-priv/keys
 ```
 
-```and add in device.mk
-# Keys
--include vendor/private/keys/keys.mk
-```
+Auto-included by `vendor/lineage/config/common.mk` (`-include vendor/lineage-priv/keys/keys.mk`) for `release-keys` signing.

@@ -9,12 +9,14 @@ PRODUCT_CERTIFICATE_OVERRIDES := \
     com.android.appsearch.apk:com.android.appsearch.apk.certificate.override \
     com.android.art:com.android.art.certificate.override \
     com.android.bluetooth:com.android.bluetooth.certificate.override \
+    com.android.bt:com.android.bt.certificate.override \
     com.android.btservices:com.android.btservices.certificate.override \
     com.android.cellbroadcast:com.android.cellbroadcast.certificate.override \
     com.android.compos:com.android.compos.certificate.override \
     com.android.configinfrastructure:com.android.configinfrastructure.certificate.override \
     com.android.connectivity.resources:com.android.connectivity.resources.certificate.override \
     com.android.conscrypt:com.android.conscrypt.certificate.override \
+    com.android.crashrecovery:com.android.crashrecovery.certificate.override \
     com.android.devicelock:com.android.devicelock.certificate.override \
     com.android.extservices:com.android.extservices.certificate.override \
     com.android.hardware.authsecret:com.android.hardware.authsecret.certificate.override \
@@ -36,6 +38,7 @@ PRODUCT_CERTIFICATE_OVERRIDES := \
     com.android.networkstack.tethering:com.android.networkstack.tethering.certificate.override \
     com.android.neuralnetworks:com.android.neuralnetworks.certificate.override \
     com.android.nfcservices:com.android.nfcservices.certificate.override \
+    com.android.npumanager:com.android.npumanager.certificate.override \
     com.android.ondevicepersonalization:com.android.ondevicepersonalization.certificate.override \
     com.android.os.statsd:com.android.os.statsd.certificate.override \
     com.android.permission:com.android.permission.certificate.override \
@@ -48,13 +51,17 @@ PRODUCT_CERTIFICATE_OVERRIDES := \
     com.android.sdkext:com.android.sdkext.certificate.override \
     com.android.support.apexer:com.android.support.apexer.certificate.override \
     com.android.telephony:com.android.telephony.certificate.override \
+    com.android.telephonycore:com.android.telephonycore.certificate.override \
     com.android.telephonymodules:com.android.telephonymodules.certificate.override \
     com.android.tethering:com.android.tethering.certificate.override \
     com.android.tzdata:com.android.tzdata.certificate.override \
+    com.android.uprobestats:com.android.uprobestats.certificate.override \
     com.android.uwb:com.android.uwb.certificate.override \
     com.android.uwb.resources:com.android.uwb.resources.certificate.override \
     com.android.virt:com.android.virt.certificate.override \
     com.android.vndk.current:com.android.vndk.current.certificate.override \
+    com.android.webapp:com.android.webapp.certificate.override \
+    com.android.webview.bootstrap:com.android.webview.bootstrap.certificate.override \
     com.android.wifi:com.android.wifi.certificate.override \
     com.android.wifi.dialog:com.android.wifi.dialog.certificate.override \
     com.android.wifi.resources:com.android.wifi.resources.certificate.override \
@@ -71,9 +78,11 @@ PRODUCT_CERTIFICATE_OVERRIDES += \
     ServiceConnectivityResources:com.android.connectivity.resources.certificate.override \
     ServiceUwbResources:com.android.uwb.resources.certificate.override \
     ServiceWifiResources:com.android.wifi.resources.certificate.override \
+    TelecomServiceResources:com.android.telecom.resources.certificate.override \
+    TelecomUi:com.android.telecomui.certificate.override \
     WifiDialog:com.android.wifi.dialog.certificate.override
 
 
-PRODUCT_DEFAULT_DEV_CERTIFICATE := vendor/private/keys/releasekey
+PRODUCT_DEFAULT_DEV_CERTIFICATE := vendor/lineage-priv/keys/releasekey
 PRODUCT_EXTRA_RECOVERY_KEYS :=
 PRODUCT_MAINLINE_BLUETOOTH_SEPOLICY_DEV_CERTIFICATES := $(dir $(PRODUCT_DEFAULT_DEV_CERTIFICATE))
